@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Dental Clinic — High quality, painless general, cosmetic, restorative, and emergency dental care. Book your appointment online.">
+  <title>Dental Clinic</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Dental Clinic Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 3C4.8 3 3 4.9 3 7.5c0 2.3.9 4.2 1.6 6.5.6 2 .9 4.5 1.8 6.2.5.9 1.6.9 2.1 0 .6-1.2 1-3.2 1.5-4.7.3-.9 1.7-.9 2 0 .5 1.5.9 3.5 1.5 4.7.5.9 1.6.9 2.1 0 .9-1.7 1.2-4.2 1.8-6.2.7-2.3 1.6-4.2 1.6-6.5C21 4.9 19.2 3 17 3c-1.8 0-3.1 1-5 1s-3.2-1-5-1z"/>
+          </svg>
+        </span>
+        <span class="brand-text">Dental Clinic</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="/" class="nav-link active">Home</a></li>
+          <li><a href="/about/" class="nav-link">About</a></li>
+          <li><a href="/treatments/" class="nav-link">Treatments</a></li>
+          <li><a href="/medical-team/" class="nav-link">Medical Team</a></li>
+          <li><a href="/contact-us/" class="nav-link">Contact Us</a></li>
+          <li class="nav-mobile-cta"><a href="/contact-us/#appointment" class="btn btn-primary btn-block">Book Appointment</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="/contact-us/#appointment" class="btn btn-primary nav-cta">Book Appointment</a>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-watermark hero-watermark-left" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="18"><path d="M55 30C30 30 15 52 15 80c0 28 12 48 20 75 7 24 12 35 22 35 9 0 14-14 22-38 5-15 16-15 21 0 8 24 13 38 22 38 10 0 15-11 22-35 8-27 20-47 20-75 0-28-15-50-40-50-16 0-24 10-34 10S71 30 55 30z"/></svg>
+      </div>
+      <div class="hero-watermark hero-watermark-right" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="18"><path d="M55 30C30 30 15 52 15 80c0 28 12 48 20 75 7 24 12 35 22 35 9 0 14-14 22-38 5-15 16-15 21 0 8 24 13 38 22 38 10 0 15-11 22-35 8-27 20-47 20-75 0-28-15-50-40-50-16 0-24 10-34 10S71 30 55 30z"/></svg>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal="fade-up">
+          <h1 class="hero-title">
+            Precision Care<br>and <span class="hero-title-accent">Painless<br>Dentistry</span>
+          </h1>
+          <p class="hero-subtitle">
+            Comprehensive preventive, cosmetic, and restorative dentistry delivered with modern digital diagnostics and gentle clinical expertise.
+          </p>
+          <div class="hero-cta-group">
+            <a href="/contact-us/#appointment" class="btn btn-primary btn-hero">Book now</a>
+          </div>
+          <div class="hero-trust-avatars">
+            <img src="/assets/trust-avatars.png" alt="Happy dental clinic patients" class="trust-avatars-img" width="175" height="44">
+            <p class="hero-trust-note">Trusted by patients across Kochi and Kerala</p>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal="fade-left">
+          <div class="hero-visual-stage">
+            <img src="/assets/hero-shapes.png" alt="" class="hero-shapes-bg" aria-hidden="true">
+            <img src="/assets/hero-doctor.png" alt="Smiling dentist in blue scrubs holding dental mirror" class="hero-photo-exact" width="520" height="693">
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section class="about section" id="about">
+      <div class="about-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual" data-reveal="fade-right">
+            <div class="about-collage-wrap">
+              <img src="/assets/about-collage.png" alt="Dental examination and happy patient checking smile" class="about-collage-img" width="600" height="580" loading="lazy">
+            </div>
+          </div>
+
+          <div class="about-content" data-reveal="fade-left">
+            <h2 class="section-title">First Impressions<br>Begin with a <span class="hero-title-accent">Smile</span></h2>
+            <p class="section-body-light">
+              Our practice is built around evidence-based dentistry, transparent treatment planning, and strict sterilization standards. From routine preventive checkups to advanced implantology and smile design, every procedure is tailored for long-term oral health and comfort.
+            </p>
+            <a href="/about/" class="btn-discover">Discover more &raquo;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TREATMENTS SECTION -->
+    <section class="treatments section" id="treatments">
+      <div class="treatments-pattern-bg" aria-hidden="true"></div>
+      <div class="container treatments-container">
+        <div class="section-header" data-reveal="fade-up">
+          <h2 class="section-title">Comprehensive Care <span class="hero-title-accent">for Your<br>Teeth</span></h2>
+          <p class="section-subtitle">
+            Specialized dental services combining 3D digital imaging, minimally invasive techniques, and biocompatible materials.
+          </p>
+        </div>
+
+        <div class="treatments-bento-grid">
+          <!-- Featured Blue Card (spans 2 columns on desktop) -->
+          <div class="treatment-featured-card" data-reveal="fade-up">
+            <div class="featured-card-pattern" aria-hidden="true"></div>
+            <div class="featured-card-body">
+              <h3>Flexible 0% EMI plans for your dental treatment</h3>
+              <a href="/treatments/" class="btn-discover btn-discover-white">Discover more &raquo;</a>
+            </div>
+            <div class="featured-tooth-icon" aria-hidden="true">
+              <svg width="78" height="78" viewBox="0 0 64 64" fill="none">
+                <path d="M21 14c-6.5 0-11 5.2-11 12.2 0 6.5 2.5 11.8 4.4 18.2 1.7 5.8 2.8 11.6 5.6 11.6 2.3 0 3.6-4.5 5.6-10.2 1.2-3.5 5.2-3.5 6.4 0 2 5.7 3.3 10.2 5.6 10.2 2.8 0 3.9-5.8 5.6-11.6C45.5 38 48 32.7 48 26.2 48 19.2 43.5 14 37 14c-4.2 0-6.5 2.6-8 2.6S25.2 14 21 14z" fill="#FFFFFF"/>
+                <path d="M47 7l1.2 3.2L51.5 11l-3.3 1.1L47 15.3l-1.1-3.2L42.6 11l3.3-.8L47 7z" fill="#FFFFFF"/>
+                <path d="M12 43l.9 2.2 2.2.7-2.2.8-.9 2.2-.8-2.2-2.2-.8 2.2-.7.8-2.2z" fill="#FFFFFF" opacity="0.85"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Card 1: Emergency Care -->
+          <article class="treatment-card book-treatment-btn" data-treatment="Emergency Care" data-reveal="fade-up">
+            <div class="treatment-icon-duo" aria-hidden="true">
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                <path d="M14 14c-4.5 0-8 3.8-8 9 0 4.8 1.8 8.6 3.2 13.4 1.2 4.2 2 8.2 4 8.2 1.6 0 2.6-3.2 4-7.2.9-2.5 3.7-2.5 4.6 0 1.4 4 2.4 7.2 4 7.2 2 0 2.8-4 4-8.2C31.2 31.6 33 27.8 33 23c0-5.2-3.5-9-8-9-3 0-4.6 1.8-5.5 1.8S17 14 14 14z" fill="#D9E4FC" stroke="#142349" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M35 8l-5 9h5l-3 8 8-11h-5l3-6h-3z" fill="#FFC861" stroke="#142349" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Emergency Care</h3>
+            <p>Immediate clinical relief for acute toothache, dental trauma, swelling, or fractured restorations with same-day triage.</p>
+          </article>
+
+          <!-- Card 2: General Dental Care -->
+          <article class="treatment-card book-treatment-btn" data-treatment="General Dental Care" data-reveal="fade-up">
+            <div class="treatment-icon-duo" aria-hidden="true">
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                <path d="M17 16c-4.5 0-8 3.8-8 9 0 4.8 1.8 8.6 3.2 13.4 1.2 4.2 2 8.2 4 8.2 1.6 0 2.6-3.2 4-7.2.9-2.5 3.7-2.5 4.6 0 1.4 4 2.4 7.2 4 7.2 2 0 2.8-4 4-8.2C34.2 33.6 36 29.8 36 25c0-5.2-3.5-9-8-9-3 0-4.6 1.8-5.5 1.8S20 16 17 16z" fill="#D9E4FC" stroke="#142349" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M22 9h16v4H22z" fill="#92C1FA" stroke="#142349" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M25 13v4M29 13v4" stroke="#142349" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>General Dental Care</h3>
+            <p>Routine oral examinations, ultrasonic scaling, digital X-rays, and composite fillings to preserve natural tooth structure.</p>
+          </article>
+
+          <!-- Card 3: Restorative Dentistry -->
+          <article class="treatment-card book-treatment-btn" data-treatment="Restorative Dentistry" data-reveal="fade-up">
+            <div class="treatment-icon-duo" aria-hidden="true">
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                <path d="M15 11c-4.2 0-7 3.2-7 7.5 0 5.5 4 9.5 16 9.5s16-4 16-9.5C40 14.2 37.2 11 33 11c-3.5 0-6 2-9 2s-5.5-2-9-2z" fill="#D9E4FC" stroke="#142349" stroke-width="2" stroke-linejoin="round"/>
+                <rect x="20" y="28" width="8" height="12" rx="2" fill="#FFC861" stroke="#142349" stroke-width="1.8"/>
+                <path d="M20 32h8M20 36h8" stroke="#142349" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <h3>Restorative Dentistry</h3>
+            <p>Precision zirconia crowns, bridges, root canal therapy, and dental implants designed to restore full bite function.</p>
+          </article>
+
+          <!-- Card 4: Cosmetic Dentistry -->
+          <article class="treatment-card book-treatment-btn" data-treatment="Cosmetic Dentistry" data-reveal="fade-up">
+            <div class="treatment-icon-duo" aria-hidden="true">
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                <path d="M17 12c-4.5 0-8 3.8-8 9 0 4.8 1.8 8.6 3.2 13.4 1.2 4.2 2 8.2 4 8.2 1.6 0 2.6-3.2 4-7.2.9-2.5 3.7-2.5 4.6 0 1.4 4 2.4 7.2 4 7.2 2 0 2.8-4 4-8.2C34.2 29.6 36 25.8 36 21c0-5.2-3.5-9-8-9-3 0-4.6 1.8-5.5 1.8S20 12 17 12z" fill="#D9E4FC" stroke="#142349" stroke-width="2" stroke-linejoin="round"/>
+                <rect x="12" y="21" width="21" height="5" rx="2" fill="#92C1FA" stroke="#142349" stroke-width="1.6"/>
+                <path d="M19 21v5M26 21v5" stroke="#142349" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <h3>Cosmetic Dentistry</h3>
+            <p>In-office teeth whitening, ultra-thin porcelain veneers, and clear aligners crafted for natural, balanced aesthetics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MEDICAL TEAM SECTION -->
+    <section class="team section" id="team">
+      <div class="team-glow" aria-hidden="true"></div>
+      <div class="container team-container">
+        <div class="team-header-row" data-reveal="fade-up">
+          <h2 class="section-title">Meet Our <span class="hero-title-accent">Dental<br>Specialists</span></h2>
+          <div class="team-header-desc">
+            <p class="section-subtitle-left">
+              Board-certified clinicians specializing in prosthodontics, endodontics, orthodontics, and minimally invasive oral surgery.
+            </p>
+            <a href="/medical-team/" class="btn-discover">Discover more &raquo;</a>
+          </div>
+        </div>
+
+        <div class="team-carousel-viewport" data-reveal="fade-up" aria-label="Our Friendly Dentists Team">
+          <div class="team-carousel-track" id="teamCarouselTrack">
+            <!-- Set 1 -->
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Lisa Norton" tabindex="0" role="button" aria-label="Book with Dr. Lisa Norton, General Dentistry">
+              <div class="team-photo-box">
+                <img src="/assets/hero-dental.jpg" alt="Dr. Lisa Norton" class="team-photo" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Lisa Norton</h3>
+                <p>General Dentistry</p>
+              </div>
+            </article>
+
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Ostin Kent" tabindex="0" role="button" aria-label="Book with Dr. Ostin Kent, Orthodontics">
+              <div class="team-photo-box">
+                <img src="/assets/doc-peter.jpg" alt="Dr. Ostin Kent" class="team-photo team-photo-top" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Ostin Kent</h3>
+                <p>Orthodontics</p>
+              </div>
+            </article>
+
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Nicole Silveira" tabindex="0" role="button" aria-label="Book with Dr. Nicole Silveira, Endodontics and Prosthodontics">
+              <div class="team-photo-box">
+                <img src="/assets/hero-doctor.png" alt="Dr. Nicole Silveira" class="team-photo team-photo-top" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Nicole Silveira</h3>
+                <p>Endodontics, Prosthodontics</p>
+              </div>
+            </article>
+
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Peter Darcy" tabindex="0" role="button" aria-label="Book with Dr. Peter Darcy, Complex Extractions">
+              <div class="team-photo-box">
+                <img src="/assets/hero-dantal-exact.jpg" alt="Dr. Peter Darcy" class="team-photo team-photo-top" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Peter Darcy</h3>
+                <p>Complex Extractions</p>
+              </div>
+            </article>
+
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Dorothy Smith" tabindex="0" role="button" aria-label="Book with Dr. Dorothy Smith, Prosthodontics">
+              <div class="team-photo-box">
+                <img src="/assets/hero-dental.jpg" alt="Dr. Dorothy Smith" class="team-photo" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Dorothy Smith</h3>
+                <p>Prosthodontics</p>
+              </div>
+            </article>
+
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Kate Eliott" tabindex="0" role="button" aria-label="Book with Dr. Kate Eliott, Implantology">
+              <div class="team-photo-box">
+                <img src="/assets/hero-doctor.png" alt="Dr. Kate Eliott" class="team-photo team-photo-top" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Kate Eliott</h3>
+                <p>Implantology</p>
+              </div>
+            </article>
+
+            <!-- Set 2 (Seamless loop duplicates) -->
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Lisa Norton" aria-hidden="true">
+              <div class="team-photo-box">
+                <img src="/assets/hero-dental.jpg" alt="" class="team-photo" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Lisa Norton</h3>
+                <p>General Dentistry</p>
+              </div>
+            </article>
+
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Ostin Kent" aria-hidden="true">
+              <div class="team-photo-box">
+                <img src="/assets/doc-peter.jpg" alt="" class="team-photo team-photo-top" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Ostin Kent</h3>
+                <p>Orthodontics</p>
+              </div>
+            </article>
+
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Nicole Silveira" aria-hidden="true">
+              <div class="team-photo-box">
+                <img src="/assets/hero-doctor.png" alt="" class="team-photo team-photo-top" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Nicole Silveira</h3>
+                <p>Endodontics, Prosthodontics</p>
+              </div>
+            </article>
+
+            <article class="team-card book-doctor-btn" data-doctor="Dr. Peter Darcy" aria-hidden="true">
+              <div class="team-photo-box">
+                <img src="/assets/hero-dantal-exact.jpg" alt="" class="team-photo team-photo-top" loading="lazy">
+              </div>
+              <div class="team-card-footer">
+                <h3>Dr. Peter Darcy</h3>
+                <p>Complex Extractions</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CLIENT TESTIMONIALS SECTION -->
+    <section class="testimonials section" id="testimonials">
+      <div class="testimonials-pattern-bg" aria-hidden="true"></div>
+      <div class="container testimonials-grid">
+        <div class="testimonials-intro" data-reveal="fade-right">
+          <h2 class="section-title">What Our<br><span class="hero-title-accent">Patients Say</span></h2>
+          <p class="section-subtitle-left">
+            Comprehensive preventive, cosmetic, and restorative dentistry delivered with modern digital diagnostics and gentle clinical expertise.
+          </p>
+          <a href="/contact-us/#appointment" class="btn btn-primary btn-sm-pill">Book now</a>
+        </div>
+
+        <div class="testimonials-cards" data-reveal="fade-left">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">&ldquo;The doctors explained my root canal procedure clearly and ensured zero discomfort throughout. Immaculate clinic and punctual care.&rdquo;</p>
+            <div class="testimonial-author">
+              <span class="author-avatar av-a" aria-hidden="true">AN</span>
+              <div>
+                <strong>Ananya Nair</strong>
+                <span>Kochi, Kerala</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">&ldquo;I visited for clear aligners and teeth whitening. The digital scan was quick, and the results exceeded my expectations.&rdquo;</p>
+            <div class="testimonial-author">
+              <span class="author-avatar av-j" aria-hidden="true">RM</span>
+              <div>
+                <strong>Rohan Menon</strong>
+                <span>Thrissur, Kerala</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WHY YOU SHOULD CHOOSE OUR CLINIC SECTION -->
+    <section class="why-choose section" id="why-choose">
+      <div class="why-glow" aria-hidden="true"></div>
+      <div class="container why-grid">
+        <div class="why-content" data-reveal="fade-right">
+          <h2 class="section-title">Why Patients<br>Trust <span class="hero-title-accent">Our Clinic</span></h2>
+          <p class="section-body-light">
+            Board-certified clinicians specializing in prosthodontics, endodontics, orthodontics, and minimally invasive oral surgery.
+          </p>
+
+          <div class="why-features">
+            <div class="why-feature-item">
+              <div class="why-icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                  <path d="M17 12c-4.5 0-8 3.8-8 9 0 4.8 1.8 8.6 3.2 13.4 1.2 4.2 2 8.2 4 8.2 1.6 0 2.6-3.2 4-7.2.9-2.5 3.7-2.5 4.6 0 1.4 4 2.4 7.2 4 7.2 2 0 2.8-4 4-8.2C34.2 29.6 36 25.8 36 21c0-5.2-3.5-9-8-9-3 0-4.6 1.8-5.5 1.8S20 12 17 12z" fill="#D9E4FC" stroke="#142349" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M19 20h6M22 17v6" stroke="#4268D2" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Complete Dental Care</h3>
+                <p>Preventive, endodontic, orthodontic, and implant treatments coordinated under one roof.</p>
+              </div>
+            </div>
+
+            <div class="why-feature-item">
+              <div class="why-icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                  <path d="M17 12c-4.5 0-8 3.8-8 9 0 4.8 1.8 8.6 3.2 13.4 1.2 4.2 2 8.2 4 8.2 1.6 0 2.6-3.2 4-7.2.9-2.5 3.7-2.5 4.6 0 1.4 4 2.4 7.2 4 7.2 2 0 2.8-4 4-8.2C34.2 29.6 36 25.8 36 21c0-5.2-3.5-9-8-9-3 0-4.6 1.8-5.5 1.8S20 12 17 12z" fill="#D9E4FC" stroke="#142349" stroke-width="2" stroke-linejoin="round"/>
+                  <circle cx="34" cy="14" r="7" fill="#FFC861" stroke="#142349" stroke-width="1.8"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Transparent Pricing</h3>
+                <p>Itemized treatment estimates upfront with flexible 0% EMI financing options.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="/contact-us/#appointment" class="btn-discover">Discover more &raquo;</a>
+        </div>
+
+        <div class="why-visual" data-reveal="fade-left">
+          <div class="why-collage">
+            <div class="why-tile why-tile-sky" aria-hidden="true"></div>
+            <div class="why-tile why-tile-photo">
+              <img src="/assets/doc-peter.jpg" alt="Smiling dentist in modern clinic" loading="lazy">
+            </div>
+            <div class="why-tile why-tile-photo">
+              <img src="/assets/hero-dental.jpg" alt="Friendly dental specialist" loading="lazy">
+            </div>
+            <div class="why-tile why-tile-blue" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BOOK APPOINTMENT SECTION -->
+    <section class="appointment section section-tinted" id="appointment">
+      <div class="container">
+        <div class="appointment-wrapper" data-reveal="fade-up">
+          <div class="appointment-promo">
+            <h2>Get <span class="text-gold">10%-Off</span> Your First Visit</h2>
+            <p>
+              Comprehensive preventive, cosmetic, and restorative dentistry delivered with modern digital diagnostics and gentle clinical expertise.
+            </p>
+            <div class="promo-highlights">
+              <div class="promo-item"><strong>MON–SAT:</strong> 9:30 AM – 7:30 PM</div>
+              <div class="promo-item"><strong>Sunday:</strong> Emergency Only</div>
+              <div class="promo-item"><strong>WhatsApp or Call:</strong> +91 98470 12345</div>
+            </div>
+          </div>
+
+          <div class="appointment-form-box">
+            <form id="appointmentForm" novalidate autocomplete="on">
+              <div class="hp-field" aria-hidden="true">
+                <label for="aptWebsite">Leave this empty</label>
+                <input type="text" id="aptWebsite" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="aptName">Full Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="aptName" name="fullName" placeholder="e.g. Sarah Johnson" required maxlength="80" autocomplete="name">
+                  <span class="field-error" id="errAptName" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="aptPhone">Phone Number <span aria-hidden="true">*</span></label>
+                  <input type="tel" id="aptPhone" name="phone" placeholder="e.g. (234) 567-8901" required maxlength="24" autocomplete="tel">
+                  <span class="field-error" id="errAptPhone" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="aptEmail">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="aptEmail" name="email" placeholder="you@example.com" required maxlength="120" autocomplete="email">
+                  <span class="field-error" id="errAptEmail" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="aptDate">Preferred Date <span aria-hidden="true">*</span></label>
+                  <input type="date" id="aptDate" name="date" required>
+                  <span class="field-error" id="errAptDate" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="aptTreatment">Treatment <span aria-hidden="true">*</span></label>
+                  <select id="aptTreatment" name="treatment" required>
+                    <option value="">Select a treatment...</option>
+                    <option value="General Dental Care">General Dental Care</option>
+                    <option value="Emergency Care">Emergency Care</option>
+                    <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                    <option value="Restorative Dentistry">Restorative Dentistry</option>
+                    <option value="Orthodontics & Aligners">Orthodontics &amp; Aligners</option>
+                    <option value="Dental Implants">Dental Implants</option>
+                  </select>
+                  <span class="field-error" id="errAptTreatment" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="aptDoctor">Preferred Doctor</label>
+                  <select id="aptDoctor" name="doctor">
+                    <option value="Any Available Specialist">Any Available Specialist</option>
+                    <option value="Dr. Lisa Norton">Dr. Lisa Norton (General)</option>
+                    <option value="Dr. Ostin Kent">Dr. Ostin Kent (Orthodontics)</option>
+                    <option value="Dr. Nicole Silveira">Dr. Nicole Silveira (Endodontics)</option>
+                    <option value="Dr. Peter Darcy">Dr. Peter Darcy (Oral Surgery)</option>
+                    <option value="Dr. Dorothy Smith">Dr. Dorothy Smith (Prosthodontics)</option>
+                    <option value="Dr. Kate Eliott">Dr. Kate Eliott (Implantology)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Preferred Time Slot <span aria-hidden="true">*</span></label>
+                <div class="time-slots" id="timeSlots" role="radiogroup" aria-label="Preferred Time Slot">
+                  <button type="button" class="time-slot" data-time="09:30 AM">09:30 AM</button>
+                  <button type="button" class="time-slot" data-time="11:00 AM">11:00 AM</button>
+                  <button type="button" class="time-slot" data-time="01:30 PM">01:30 PM</button>
+                  <button type="button" class="time-slot" data-time="03:30 PM">03:30 PM</button>
+                  <button type="button" class="time-slot" data-time="05:00 PM">05:00 PM</button>
+                </div>
+                <input type="hidden" id="aptTime" name="time" value="">
+                <span class="field-error" id="errAptTime" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="aptNotes">Notes (Optional)</label>
+                <textarea id="aptNotes" name="notes" rows="2" maxlength="400" placeholder="Any symptoms, questions, or preferences..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="aptSubmitBtn">
+                Book now
+              </button>
+            </form>
+
+            <div class="form-success-card" id="aptSuccessCard" hidden aria-live="polite">
+              <div class="success-icon" aria-hidden="true">&#10003;</div>
+              <h3>Appointment Request Received</h3>
+              <p id="aptSuccessSummary"></p>
+              <button type="button" class="btn btn-outline" id="aptResetBtn">Book Another Visit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (Primary Royal Blue + Social Links + Mercatus Credit) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand brand-footer">
+          <span class="brand-text">Dental Clinic<span class="brand-dot">.</span></span>
+        </a>
+        <p>Evidence-based general, cosmetic, and specialist dental care in Ernakulam, Kochi, Kerala.</p>
+        <div class="footer-socials" aria-label="Social Media Links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/></svg>
+          </a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://wa.me/919847012345" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2a9.95 9.95 0 0 0-8.46 15.22L2 22l4.94-1.53A9.96 9.96 0 1 0 12.03 2zm5.8 14.08c-.24.68-1.42 1.3-1.96 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.34-5.14-4.54-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.85 2.08.93 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.31.38-.45.51-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.08.13.08.73-.16 1.41z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/treatments/">Treatments</a></li>
+          <li><a href="/medical-team/">Medical Team</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+          <li><a href="/contact-us/#appointment">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Get in Touch</h4>
+        <p>MG Road, Ernakulam, Kochi, Kerala 682016</p>
+        <p>care@dentalclinickochi.in</p>
+        <p>MON–SAT 9:30AM–7:30PM</p>
+        <p class="footer-phone">+91 98470 12345</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Copyright &copy; 2026 Dental Clinic. All rights reserved.</p>
+      <p class="footer-dev">Crafted by <a href="https://mercatusco.in/" target="_blank" rel="noopener noreferrer">Mercatus</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Icon -->
+  <a href="https://wa.me/919847012345" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat with us on WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2a9.95 9.95 0 0 0-8.46 15.22L2 22l4.94-1.53A9.96 9.96 0 1 0 12.03 2zm5.8 14.08c-.24.68-1.42 1.3-1.96 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.34-5.14-4.54-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.85 2.08.93 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.31.38-.45.51-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.08.13.08.73-.16 1.41z"/>
+    </svg>
+  </a>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
